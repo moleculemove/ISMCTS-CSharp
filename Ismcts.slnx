@@ -1,0 +1,15 @@
+<Solution>
+  <Folder Name="/benchmarks/">
+    <Project Path="benchmarks/Ismcts.Bench/Ismcts.Bench.csproj" />
+  </Folder>
+  <Folder Name="/samples/">
+    <Project Path="samples/Ismcts.Sample.KuhnPoker/Ismcts.Sample.KuhnPoker.csproj" />
+    <Project Path="samples/Ismcts.Sample.Mancala/Ismcts.Sample.Mancala.csproj" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="src/Ismcts/Ismcts.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Ismcts.Tests/Ismcts.Tests.csproj" />
+  </Folder>
+</Solution>

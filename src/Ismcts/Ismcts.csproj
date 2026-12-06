@@ -1,0 +1,42 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!--
+    The package is built from this file only: `dotnet pack src/Ismcts -c Release`.
+    Version lives in ../../Directory.Build.props so every project reports the same one.
+  -->
+  <PropertyGroup>
+    <TargetFramework>netstandard2.1</TargetFramework>
+    <LangVersion>8.0</LangVersion>
+    <AssemblyName>Ismcts</AssemblyName>
+    <RootNamespace>Ismcts</RootNamespace>
+  </PropertyGroup>
+
+  <!-- NuGet metadata -->
+  <PropertyGroup>
+    <PackageId>Ismcts</PackageId>
+    <Authors>moleculemove</Authors>
+    <Company>moleculemove</Company>
+    <Copyright>Copyright © 2026 moleculemove</Copyright>
+    <Description>Information set Monte Carlo tree search for .NET: closed loop, open loop, single observer and multiple observer ISMCTS, plus information-set-keyed variants. A C# port of Wallace-Watler/java-mcts (MIT).</Description>
+    <PackageTags>mcts;monte-carlo-tree-search;ismcts;game-ai;imperfect-information;decision-making;reinforcement-learning</PackageTags>
+    <PackageProjectUrl>https://github.com/moleculemove/ISMCTS-CSharp</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/moleculemove/ISMCTS-CSharp</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+    <PublishRepositoryUrl>true</PublishRepositoryUrl>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <PackageIcon>icon.png</PackageIcon>
+    <PackageRequireLicenseAcceptance>false</PackageRequireLicenseAcceptance>
+    <IncludeSymbols>true</IncludeSymbols>
+    <SymbolPackageFormat>snupkg</SymbolPackageFormat>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Readme shown on nuget.org: the English one, renamed to README.md inside the package. -->
+    <None Include="..\..\README.en.md" Pack="true" PackagePath="README.md" />
+    <None Include="..\..\assets\icon.png" Pack="true" PackagePath="\" />
+    <!-- MIT requires the notice to travel with copies; the expression above only links to it. -->
+    <None Include="..\..\LICENSE" Pack="true" PackagePath="\" />
+  </ItemGroup>
+
+</Project>

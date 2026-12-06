@@ -1,0 +1,15 @@
+<Project>
+
+  <!-- Shared settings. Keep this file free of anything that only one project needs. -->
+  <PropertyGroup>
+    <Version>0.1.0</Version>
+    <Product>Ismcts</Product>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <NoWarn>CS1591</NoWarn>
+    <DebugType>portable</DebugType>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+
+</Project>
